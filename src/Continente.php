@@ -1,9 +1,9 @@
 <?php declare(strict_types=1);
 
 enum Continente:string {
-  case America = 'America';
-  case Europa = 'Europa';
-  case Asia = 'Asia';
-  case Oceania = 'Oceania';
-  case Africa = 'Africa';
+  case AMERICA = 'America';
+  case EUROPA = 'Europa';
+  case ASIA = 'Asia';
+  case OCEANIA = 'Oceania';
+  case AFRICA = 'Africa';
 }

@@ -6,7 +6,8 @@ function tiempoSinGanarMundial(array $equipos): string {
   $equipoConMasTiempoSinGanar = '';
   
   foreach ($equipos as $equipo) {
-    if($equipo->ultimoMundialGanado <= $tiempoSinGanar) {
+    if($equipo->ultimoMundialGanado->getFecha() <= $tiempoSinGanar) {
+      $tiempoSinGanar = $equipo->ultimoMundialGanado->getFecha();
       $equipoConMasTiempoSinGanar = $equipo->nombre;
     }
   }

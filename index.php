@@ -13,5 +13,5 @@ echo $equipoConMasTiempoSinGanar . PHP_EOL . PHP_EOL;
 $equiposOrdenados = equiposConMundialesGanados($equipos);
 echo "Lista de equipos con mundiales ganados: " . PHP_EOL;
 foreach($equiposOrdenados as $equipo) {
-  echo "Equipo: {$equipo->nombre} - Mundiales Ganados: {$equipo->mundialesGanados} ". PHP_EOL;
+  echo "Equipo: {$equipo->nombre} - Mundiales Ganados: {$equipo->mundialesGanados} - {$equipo->ultimoMundialGanado->getFecha()}". PHP_EOL;
 }
