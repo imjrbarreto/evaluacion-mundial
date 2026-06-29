@@ -10,7 +10,7 @@ function tiempoSinGanarMundial(array $equipos): string {
       $equipoConMasTiempoSinGanar = $equipo->nombre;
     }
   }
-  // echo "Equipo con mas tiempo sin ganar un mundial: " . PHP_EOL;
+
   return $equipoConMasTiempoSinGanar;
 }
 
@@ -19,11 +19,6 @@ function equiposConMundialesGanados(array $equipos) {
   usort($equipos, function ($a, $b) {
     return $b->mundialesGanados <=> $a->mundialesGanados;
   });
-
-  // echo "Lista de equipos con mundiales ganados: " . PHP_EOL;
   
-  // foreach($equipos as $equipo) {
-  //   echo "Equipo: {$equipo->nombre} - Mundiales Ganados: {$equipo->mundialesGanados} ". PHP_EOL;
-  // }
   return $equipos;
 }
