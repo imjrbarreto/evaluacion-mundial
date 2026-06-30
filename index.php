@@ -1,17 +1,16 @@
 <?php declare(strict_types=1);
 
-require_once __DIR__ . '/src/utils.php';
 require_once __DIR__ . '/src/data.php';
+require_once __DIR__ . '/src/MundialPack.php';
 
 
-// item 1
-$equipoConMasTiempoSinGanar = tiempoSinGanarMundial($equipos);
+$mundialPack = new MundialPack($equipos);
 echo "Equipo con mas tiempo sin ganar un mundial: " . PHP_EOL;
-echo $equipoConMasTiempoSinGanar . PHP_EOL . PHP_EOL;
+echo $mundialPack->tiempoSinGanar() . PHP_EOL;
+echo PHP_EOL;
 
-// item 2
-$equiposOrdenados = equiposConMundialesGanados($equipos);
+
 echo "Lista de equipos con mundiales ganados: " . PHP_EOL;
-foreach($equiposOrdenados as $equipo) {
-  echo "Equipo: {$equipo->nombre} - Mundiales Ganados: {$equipo->mundialesGanados}". PHP_EOL;
+foreach($mundialPack->listaDeCampeones() as $lista) {
+  echo "Equipo: {$lista->nombre} - Mundiales Ganados: {$lista->mundialesGanados}". PHP_EOL;
 }
